@@ -46,7 +46,7 @@ Building in release-mode also directs the compiler to completely remove:
 
 
 # Usage
-`./<exec_path> [--tests, --fpath=...]`
+./bin/debug/wordfreq --test
 
 ### Runtime arguments (`<arguments>`)
 Provide one or more. Order of provided arguments does not matter.
